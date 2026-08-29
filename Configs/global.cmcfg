@@ -1,0 +1,32 @@
+# CMoney Global Configuration File
+
+default_currency=USD
+currency_position=left
+max_accounts=10
+max_account_name_length=32
+allow_negative_balance=true
+auto_backups=true
+confirm_on_delete=true
+max_backups=5
+allow_future_dates=false
+date_format=DD-MM-YYYY
+obfuscate_account_files=false
+
+
+
+
+END
+
+# Information
+
+default_currency -> The default currency accounts will use when created.
+
+max_accounts -> Sets the maximum number of accounts that can be created. 0 will allow an infinite number of accounts.=
+max_account_name_length -> Sets the largest an account name can be set to. Set to -1 for infinite (not recommended).
+allow_negative_balance -> Allows or disallows accounts to have a balance smaller than 0.
+auto_backups -> Enables or disables automatic backups of accounts.
+
+confirm_on_delete -> Asks the user for confirmation before deleting an account or transaction.
+max_backups -> Maximum number of backups an account can have before they are deleted. (oldest backup deleted first.)
+allow_future_dates -> Allows or disallows adding transactions with dates from the future.
+date_format -> The format in which to display dates | Allowed formats: DD-MM-YYYY, DD-MM-YY, MM-DD-YYYY, MM-DD-YY, YY-MM-DD, YYYY-MM-DD.
